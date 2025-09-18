@@ -1,0 +1,1 @@
+This document outlines the legal arguments for extending ICC jurisdiction to cyber warfare, citing precedents from conventional warfare and international humanitarian law principles. It discusses the challenges of attribution and the definition of armed conflict in the digital realm.
