@@ -1,0 +1,1 @@
+An in-depth legal commentary on Article 6 of the Rome Statute, defining the crime of genocide. It covers the mental element (dolus specialis), the acts constituting genocide, and the protected groups, with references to key jurisprudence.
