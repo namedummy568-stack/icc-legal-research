@@ -1,0 +1,1 @@
+A detailed analysis of the Prosecutor v. Bemba Gombo case, focusing on the legal reasoning behind the conviction and subsequent acquittal, particularly concerning command responsibility and the definition of sexual violence as a war crime under the Rome Statute.
